@@ -1,0 +1,20 @@
+{
+  "name": "jspoo-03-03-2026-guilherme-pim",
+  "version": "1.0.0",
+  "description": "Revisão POO com JS",
+  "homepage": "https://github.com/Guilhermecapacete/jsPOO-03-03-2026-guilherme-pim#readme",
+  "bugs": {
+    "url": "https://github.com/Guilhermecapacete/jsPOO-03-03-2026-guilherme-pim/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Guilhermecapacete/jsPOO-03-03-2026-guilherme-pim.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
